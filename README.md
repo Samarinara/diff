@@ -1,21 +1,41 @@
-# Next.js template
+# diff
 
-This is a Next.js template with shadcn/ui.
+Generate a beautiful profile summary from any git forge URL.
 
-## Adding components
+Supports **GitHub**, **GitLab**, **Codeberg**, **SourceHut**, and **Bitbucket**.
 
-To add components to your app, run the following command:
+## Features
+
+- **Profile card** — avatar, name, bio, location, company, followers, following
+- **Language breakdown** — pie chart of languages used across repos
+- **Commit activity** — weekly commit chart for top repos
+- **Repository grid** — sortable list of repos with stars, forks, topics
+- **Dark/light mode** — automatic theme support
+
+## Getting started
 
 ```bash
-npx shadcn@latest add button
+pnpm install
+pnpm dev
 ```
 
-This will place the ui components in the `components` directory.
+Open [http://localhost:3000](http://localhost:3000), paste a git forge URL, and see the profile.
 
-## Using components
+## Scripts
 
-To use the components in your app, import them as follows:
+| Command            | Description          |
+| ------------------ | -------------------- |
+| `pnpm dev`         | Start dev server     |
+| `pnpm build`       | Production build     |
+| `pnpm start`       | Start production     |
+| `pnpm lint`        | Run ESLint           |
+| `pnpm format`      | Format with Prettier |
+| `pnpm typecheck`   | Type-check with tsc  |
 
-```tsx
-import { Button } from "@/components/ui/button";
-```
+## Tech stack
+
+- **Framework** — Next.js 16 (App Router)
+- **Styling** — Tailwind CSS 4, shadcn/ui
+- **Charts** — Recharts
+- **Icons** — Lucide
+- **Language** — TypeScript
